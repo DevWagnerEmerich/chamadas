@@ -1,0 +1,61 @@
+export const initialClasses = [
+  {
+    id: "2emti",
+    name: "2º Ano EMTI",
+    students: [
+      { number: 1, name: "ANA CLARA NUNES DA LUZ" },
+      { number: 2, name: "ANTONIO AUGUSTO COSTA" },
+      { number: 3, name: "ASHELEY JULIA DE ALMEIDA DIAS" },
+      { number: 4, name: "CAIQUE SAMUEL SILVA EMIDIO" },
+      { number: 5, name: "CRISLAINE SAMELA BAHIA ROCHA" },
+      { number: 6, name: "ENZO GABRIEL MOREIRA AGUIAR" },
+      { number: 7, name: "GABRIEL ARTHUR LACERDA DE S MIRANDA" },
+      { number: 8, name: "GABRIEL HENRIQUE SANTOS MOREIRA" },
+      { number: 9, name: "GABRIELA BARBOSA DA SILVA" },
+      { number: 10, name: "JENNIFER VITORIA ALIPIO AUGUSTO" },
+      { number: 11, name: "JENNIFER VITÓRIA ANDRÉ LOPES" },
+      { number: 12, name: "KARINE SOUSA SANTOS" },
+      { number: 13, name: "LEONARDO FONTOURA FERREIRA" },
+      { number: 14, name: "MAISA BEATRIZ AMORIM PEREIRA" },
+      { number: 15, name: "MARCOS RODRIGUES PAIXÃO" },
+      { number: 16, name: "NICOLAS FILIPE RIBEIRO DE SOUSA" },
+      { number: 17, name: "NICOLY GABRIELY BRAGA DE OLIVEIRA" },
+      { number: 18, name: "NYCOLLAS DANIEL DA SILVA DE P NOVAES" },
+      { number: 19, name: "RHILLARY VICTORIA SILVA DE OLIVEIRA" },
+      { number: 20, name: "SAMUEL FREITAS GOMES" },
+      { number: 21, name: "SAMUEL LUCAS DA SILVA ALMEIDA" },
+      { number: 22, name: "SOPHIA LORHAYNNE DE ANDRADE WARKEN" },
+      { number: 23, name: "STEPHANY MIRANDA CABRAL" },
+      { number: 24, name: "THAIMORY DA SILVA MARCIANO" },
+      { number: 25, name: "YASMIM VIEIRA DO VALE" },
+      { number: 26, name: "YASMIN CAROLINE DE PAULA SILVA" },
+      { number: 27, name: "SARA GOMES JACINTO" },
+      { number: 28, name: "DAVI HENRIQUE SELIM" },
+      { number: 29, name: "ANNA LUIZA DE PAULA SILVA" },
+      { number: 30, name: "BRUNA TAINARA ALMEIDA DE ANDRADE" },
+      { number: 31, name: "CAIO GONÇALVES DA SILVA SOUSA" },
+      { number: 32, name: "JOANA MARIA DE SOUZA AVELINO" },
+      { number: 33, name: "GABRIEL ANTONIO OLIVEIRA" },
+      { number: 35, name: "HINGRID MARIA DE SOUZA AZEVEDO" }
+    ]
+  },
+  {
+    id: "3emti",
+    name: "3º Ano EMTI",
+    students: [
+      { number: 1, name: "ADRIELLY SILVA DO CARMO" },
+      { number: 2, name: "GABRIELE PAULA JANUARIA SOUZA" },
+      { number: 3, name: "GUILHERME GABRIEL MIRANDA DA SILVA" },
+      { number: 4, name: "KEZIA LO RUAMA ROSA MANTESSO" },
+      { number: 5, name: "MARIELLY VITÓRIA MARTINS DUTRA" },
+      { number: 6, name: "NICOLY EDUARDA SILVA DE ALMEIDA" },
+      { number: 7, name: "PEDRO HENRIQUE GOMES DA SILVA" },
+      { number: 8, name: "RAYLANDER PIETRO GUEDES UMBELINO" },
+      { number: 9, name: "VITORIA BREDER DIAS" },
+      { number: 10, name: "WESLEY HENRIQUE DE SOUZA" },
+      { number: 11, name: "ADRIELLY KELLY FAGUNDES DA SILVA" },
+      { number: 12, name: "ANA VICTORIA DA SILVA LIMA" },
+      { number: 13, name: "ALLYFE HENRICK RESENDE SANTOS" }
+    ]
+  }
+];
